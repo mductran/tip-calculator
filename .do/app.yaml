@@ -1,0 +1,16 @@
+{
+  "name": "tip-calculator",
+  "region": "sgp",
+  "static_sites": [
+    {
+      "name": "web",
+      "github": {
+        "repo": "mductran/tip-calculator",
+        "branch": "release",
+        "deploy_on_push": true
+      },
+      "source_dir": "/site",
+      "environment_slug": "html"
+    }
+  ]
+}
